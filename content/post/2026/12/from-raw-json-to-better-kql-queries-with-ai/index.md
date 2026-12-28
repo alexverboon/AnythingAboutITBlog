@@ -1,7 +1,7 @@
 ---
 title: "From Raw JSON to Better KQL Queries with AI"
 layout: "post"
-date: 2026-12-28T11:54:03Z
+date: 2026-12-28T10:54:03Z
 slug: "from-raw-json-to-better-kql-queries-with-ai"
 aliases:
   - "/2026/12/from-raw-json-to-better-kql-queries-with-ai/"
