@@ -34,20 +34,20 @@
     <meta property="twitter:image" content="{{ .Site.BaseURL }}/{{ .Site.Params.header_image }}" />
     {{ end }}
 
-    {{ if .Params.title }}
-    <meta name="title" content="{{ .Params.title }}" />
-    <meta property="og:title" content="{{ .Params.title }}" />
-    <meta property="twitter:title" content="{{ .Params.title }}" />
+    {{ if .Title }}
+    <meta name="title" content="{{ .Title }}" />
+    <meta property="og:title" content="{{ .Title }}" />
+    <meta property="twitter:title" content="{{ .Title }}" />
     {{ else }}
     <meta name="title" content="{{ .Site.Params.title }}" />
     <meta property="og:title" content="{{ .Site.Params.title }}" />
     <meta property="twitter:title" content="{{ .Site.Params.title }}" />
     {{ end }}
 
-    {{ if .Params.description }}
-    <meta name="description" content="{{ .Params.description }}">
-    <meta property="og:description" content="{{ .Params.description }}" />
-    <meta property="twitter:description" content="{{ .Params.description }}" />
+    {{ if .Description }}
+    <meta name="description" content="{{ .Description }}">
+    <meta property="og:description" content="{{ .Description }}" />
+    <meta property="twitter:description" content="{{ .Description }}" />
     {{ else }}
     <meta name="description" content="{{ .Site.Params.description }}">
     <meta property="og:description" content="{{ .Site.Params.description }}" />

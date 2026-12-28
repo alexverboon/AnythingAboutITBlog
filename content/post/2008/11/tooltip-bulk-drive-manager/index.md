@@ -18,7 +18,7 @@ Easily and quickly disable USB Storage Drives, CD and Floppy drives across the n
 
 The tool is actually just configuring the appropriate system services , therefore after applying a configuration setting, the system must be rebooted so that the change can take effect.
 
-[](file:///C:/Users/Alex/AppData/Local/Temp/WindowsLiveWriter-429641856/supfiles164A48B7/image[9].png)[
+[
 ![](images/image-thumb2.png)
 ](images/image-thumb2.png)
 

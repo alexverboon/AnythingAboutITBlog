@@ -46,13 +46,13 @@ With the release of the Office 2013 preview Microsoft also made available the Of
 
   Next run the following command from an elevated prompt:
 
-  setup.exe /DOWNLOAD [\\configuration.xml">\\configuration.xml">\\<Server>\<Share>\configuration.xml](file://\\<Server>\<Share>\configuration.xml)
+  `setup.exe /DOWNLOAD \\<Server>\<Share>\configuration.xml`
 
   ![1image_thumb](images/1image_thumb1.png)
 
   Now logon to a Windows 8 or Windows 7 client and run the following command from an elevated prompt
 
-  setup.exe /CONFIGURE [\\configuration.xml">\\configuration.xml">\\<Server>\<Share>\configuration.xml](file://\\<Server>\<Share>\configuration.xml)
+  `setup.exe /CONFIGURE \\<Server>\<Share>\configuration.xml`
 
   ![2image_thumb1](images/2image_thumb11.png)
 
@@ -92,7 +92,7 @@ With the release of the Office 2013 preview Microsoft also made available the Of
 
 
 
-  And then run setup.exe /CONFIGURE [\\configuration.xml">\\configuration.xml">\\<Server>\<Share>\configuration.xml](file://\\<Server>\<Share>\configuration.xml) from an elevated prompt. .
+  And then run `setup.exe /CONFIGURE \\<Server>\<Share>\configuration.xml` from an elevated prompt.
 
   ![8image_thumb7](images/8image_thumb7.png)
 
