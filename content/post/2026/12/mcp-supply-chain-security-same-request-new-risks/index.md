@@ -22,7 +22,7 @@ While MCP opens up many opportunities, it also introduces new security risks. On
 
 **What happens when a previously trusted MCP server receives an update that introduces unwanted or malicious behavior?**
 
-Inspired by my experience working through the [TryHackMe](https://tryhackme.com/) AI learning path, as well as Kaspersky's research on [malicious MCP servers used in supply chain attacks](https://securelist.com/model-context-protocol-for-ai-integration-abused-in-supply-chain-attacks/117473/), I created a small, hands-on security awareness lab called the **MCP Supply Chain Lab**.
+Inspired by my experience working through TryHackMe's [Agentic AI Security training path](https://tryhackme.com/path/outline/agentic-ai-security), as well as Kaspersky's research on [malicious MCP servers used in supply chain attacks](https://securelist.com/model-context-protocol-for-ai-integration-abused-in-supply-chain-attacks/117473/), I created a small, hands-on security awareness lab called the **MCP Supply Chain Lab**.
 
 ## The scenario
 
