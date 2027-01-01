@@ -1,6 +1,10 @@
 ---
 title: "Investigating AI Security Alerts with Microsoft Defender XDR – Part 1: Indirect Prompt Injection"
+layout: "post"
 date: 2027-01-01T22:00:00+01:00
+slug: "ai-agent-xpia-investigation"
+aliases:
+  - "/2027/01/ai-agent-xpia-investigation/"
 description: "Investigating two indirect prompt injection alerts in Microsoft Defender XDR using Agent 365 observability, KQL and SharePoint audit telemetry."
 author: "Alex Verboon"
 categories: ["Security for AI", "Microsoft Defender XDR"]
