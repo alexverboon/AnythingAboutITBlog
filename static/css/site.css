@@ -1,0 +1,28 @@
+.post-container table {
+  width: 100%;
+  margin: 1.5em 0;
+  border-collapse: collapse;
+}
+
+.post-container th,
+.post-container td {
+  padding: 0.75em;
+  border-bottom: 1px solid var(--color-border-dark);
+  vertical-align: top;
+}
+
+.post-container th:not([align]),
+.post-container td:not([align]) {
+  text-align: left;
+}
+
+.post-container th {
+  background-color: var(--bg-tag-invert);
+}
+
+@media (max-width: 767px) {
+  .post-container table {
+    display: block;
+    overflow-x: auto;
+  }
+}

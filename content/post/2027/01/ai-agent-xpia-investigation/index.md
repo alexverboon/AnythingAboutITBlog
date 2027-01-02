@@ -96,7 +96,6 @@ The alert evidence includes classifications from MITRE ATLAS and the OWASP Top 1
 
 | Alert evidence field | Classification |
 |---|---|
-| `MitreAtlasTactics` | DefenseEvasion, Execution |
 | `MitreAtlasTechniques` | [AML.T0051 – LLM Prompt Injection](https://atlas.mitre.org/techniques/AML.T0051), [AML.T0051.001 – Indirect Prompt Injection](https://atlas.mitre.org/techniques/AML.T0051.001) |
 | `OWASPCategory` | [ASI01 – Agent Goal Hijack](https://genai.owasp.org/agentic-applications-2026/asi01-agent-goal-hijack/) |
 
